@@ -1,4 +1,6 @@
 # -EtherChannel-DHCP-OSPF-NAT
+<img width="934" height="902" alt="image" src="https://github.com/user-attachments/assets/fc16d8eb-f6cf-48b0-87c2-b19e71e652e6" />
+
 结构：网络按照三层结构构建，拥有 200 Mbps 的冗余骨干网 (EtherChannel) 和 1 Gbps 的服务器连接。
 连通性：VLAN 10、20 和 30 中的所有客户端都通过 IP Helper 配置从 DHCP 服务器自动接收 IP 设置。
 互联网：多亏了 Router_1 上的 NAT 配置和 OSPF 路由，所有 VLAN 都能上网。
